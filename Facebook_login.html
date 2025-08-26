@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Login Page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #b8aeae;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1877f2;
+            font-size: 48px;
+            margin-top: 60px;
+            font-weight: bold;
+        }
+
+        .login-container {
+            width: 400px;
+            background-color: #f3f0f0;
+            margin: 40px auto;  /* centers the div horizontally */
+            border-radius: 10px;
+            box-shadow: 5px 5px 25px 2px rgba(139, 139, 139, 0.8);
+            padding: 40px 30px;
+            box-sizing: border-box;
+        }
+
+        .login-title {
+            text-align: center;
+            font-size: 22px;
+            color: #000;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        input[type="email"], 
+        input[type="password"] {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        input[type="button"] {
+            width: 100%;
+            background-color: #1877f2;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            color: white;
+            padding: 12px;
+            margin-top: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        input[type="button"]:hover {
+            background-color: #6daaef;
+        }
+
+        .link-text {
+            color: #1877f2;
+            font-size: 15px;
+            margin-top: 15px;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .link-text:hover {
+            text-decoration: underline;
+            color: #547ad4;
+        }
+    </style>
+</head>
+<body>
+    <h1>facebook</h1>
+    <div class="login-container">
+        <p class="login-title">Log in to Facebook</p>
+        <form>
+            <input type="email" placeholder="Email address or phone number" required>
+            <input type="password" placeholder="Password" required>
+            <input type="button" value="Log In">
+        </form>
+        <p class="link-text">Forgotten account?</p>
+        <p class="link-text">Sign up for Facebook</p>
+    </div>
+</body>
+</html>
